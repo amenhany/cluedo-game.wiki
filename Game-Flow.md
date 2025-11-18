@@ -1,10 +1,8 @@
-# 🎮 Game Flow (Step-by-Step)
-
 This page shows how a full game round progresses.
 
 ---
 
-# 🧭 1. Start of Turn
+# 1. Start of Turn
 1. Roll the dice by clicking on it or using the **`D`** key.  
 2. Red dots show valid movement tiles.  
 3. If a room name appears **red**, you can enter it.
@@ -15,7 +13,7 @@ This page shows how a full game round progresses.
 
 ---
 
-# 💬 3. Making a Suggestion
+# 2. Making a Suggestion
 When you enter a room, you can start a suggestion which requires you to choose:
 - A suspect  
 - A weapon  
@@ -34,7 +32,7 @@ Then, players attempt to refute the suggestion:
 
 ---
 
-# 🧾 4. Using Detective Notes
+# 3. Using Detective Notes
 Open notes by hovering over them or using the **`N`** key.
 Track:
 - Confirmed info  
@@ -47,7 +45,7 @@ You'll later circle your final choices here when you're ready to accuse.
 
 ---
 
-# 🗡️ 5. Making an Accusation
+# 4. Making an Accusation
 - Enter the **CLUE room** (stairs under the Hall).  
 - Decide your final claim in the notes (circle a suspect, a weapon and a room).  
 - Make your accusation.
@@ -63,7 +61,7 @@ If all players fail → everyone loses.
 
 ---
 
-# 🎛️ Keybinds
+# Keybinds
 
 | Feature | Key |
 |--------|-----|
