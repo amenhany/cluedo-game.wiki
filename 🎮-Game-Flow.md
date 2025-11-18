@@ -55,8 +55,8 @@ Incorrect → you're out.
 If all players fail → everyone loses.
 
 <p>
-<img width="547" height="538" alt="image" src="https://github.com/user-attachments/assets/e841f823-aaca-4793-94e8-4bd5fda12d0e" />
-<img width="470" height="538" alt="image" src="https://github.com/user-attachments/assets/53def077-4ce0-4863-b2b9-637645261a7b" />
+<img width="407" height="400" alt="image" src="https://github.com/user-attachments/assets/e841f823-aaca-4793-94e8-4bd5fda12d0e" />
+<img width="350" height="400" alt="image" src="https://github.com/user-attachments/assets/53def077-4ce0-4863-b2b9-637645261a7b" />
 </p>
 
 ---
