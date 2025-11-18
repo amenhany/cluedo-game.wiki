@@ -1,1 +1,2 @@
-Welcome to the cluedo-game wiki!
+Welcome to the Cluedo wiki!
+Navigate to the other pages via the sidebar.
