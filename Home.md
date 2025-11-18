@@ -13,10 +13,13 @@ One card from each category is hidden in the solution envelope.
 ---
 
 # How Players Deduce the Murder
-Players take turns moving around a mansion, collecting clues, and making suggestions. Each player is given a set of cards which means they are safe (not in the envelope). Other players must reveal matching cards from their hand to disprove suggestions, gradually eliminating false possibilities.
+Each player is given a set of cards which means they are safe (not in the envelope).
 
-Players keep track of the safe cards in their detective notes as well as who has which cards to eliminate possibilities.
-Once confident, players travel to the **CLUE room** and make a final accusation.
+Players take turns moving around a mansion, collecting clues, and making suggestions. Players would suggest a certain suspect did it with a certain weapon in a certain room, then
+
+Other players must reveal matching cards from their hand to disprove suggestions. Players keep track of the safe cards in their detective notes as well as who has which cards to eliminate possibilities.
+
+If a suggestion wasn't refuted (no one has a card matching the given suggestion) then it is most likely correct. Players would then travel to the **CLUE room** and make a final accusation.
 
 A correct accusation wins the game.  
 An incorrect accusation eliminates that player from winning.
