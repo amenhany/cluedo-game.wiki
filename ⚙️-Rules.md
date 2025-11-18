@@ -30,7 +30,7 @@ There are 18 total cards, so if the number of players is 4 or 5 then there will 
 ## 1. Return Suspects After Suggestions  
 
 When enabled:
-- After each suggestion, suspects return to their original starting positions.
+- After each suggestion, suspects return to their position before the suggestion took place.
 
 When disabled:
 - Suggested suspects remain in the room they were moved into.
